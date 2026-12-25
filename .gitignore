@@ -1,0 +1,50 @@
+# === SECRETS & LOCAL CONFIG (NEVER COMMIT) ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+clip.key
+runtime/clip.key
+
+# === VIRTUAL ENVIRONMENTS & CACHE ===
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# === LOCAL RUNTIME, DATABASES & RECORDINGS (PRIVACY) ===
+runtime/
+incidents.db
+incidents.db-wal
+incidents.db-shm
+*.db
+*.sqlite
+*.sqlite3
+saved_clips/*
+!saved_clips/.gitkeep
+test_videos/*
+!test_videos/.gitkeep
+feedback_dataset/*
+!feedback_dataset/.gitkeep
+benchmarks/*
+!benchmarks/.gitkeep
+
+# === LARGE MODEL WEIGHTS (AUTO-DOWNLOADED BY SETUP / FIRST RUN) ===
+*.pt
+*.pth
+*.onnx
+*.task
+*.npz
+models/*
+!models/.gitkeep
+
+# === IDE & OS FILES ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

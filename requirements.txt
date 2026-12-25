@@ -1,0 +1,15 @@
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+google-genai>=2.0.0
+mediapipe>=0.10.20
+pydantic>=2.7.0
+pillow>=10.0.0
+streamlit>=1.38.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+numpy>=1.26.0
+pandas>=2.0.0
+cryptography>=42.0.0
+matplotlib>=3.8.0
+onnx>=1.16.0
+sounddevice>=0.4.6

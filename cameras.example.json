@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Classroom-Cam-01",
+    "source": "0",
+    "exam_mode": true,
+    "pose": true,
+    "flip": true,
+    "blur_faces": false,
+    "low_light": false,
+    "restricted_zone": ""
+  },
+  {
+    "name": "Corridor-RTSP-02",
+    "source": "rtsp://admin:password@192.168.1.51:554/stream1",
+    "exam_mode": false,
+    "pose": true,
+    "flip": false,
+    "blur_faces": true,
+    "low_light": true,
+    "restricted_zone": "0.70,0.35,0.98,0.98"
+  }
+]
